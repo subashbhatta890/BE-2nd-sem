@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Looping Statements</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+        }
+
+        .box{
+            width:400px;
+            margin:40px auto;
+            padding:20px;
+            background:white;
+            border:1px solid gray;
+            border-radius:8px;
+        }
+
+        input{
+            width:60px;
+            padding:5px;
+        }
+
+        button{
+            padding:8px 15px;
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>JavaScript Looping Statements</h2>
+
+<label>Enter a Number:</label>
+<input type="number" id="num" value="5">
+
+<br><br>
+
+<button onclick="showLoops()">Show Loops</button>
+
+<hr>
+
+<p id="output"></p>
+
+</div>
+
+<script>
+
+function showLoops(){
+
+    let n = Number(document.getElementById("num").value);
+
+    let result = "<b>For Loop:</b><br>";
+
+    // For Loop
+    for(let i=1;i<=n;i++){
+        result += i + " ";
+    }
+
+    result += "<br><br><b>While Loop:</b><br>";
+
+    // While Loop
+    let j=1;
+    while(j<=n){
+        result += j + " ";
+        j++;
+    }
+
+    result += "<br><br><b>Do While Loop:</b><br>";
+
+    // Do While Loop
+    let k=1;
+    do{
+        result += k + " ";
+        k++;
+    }while(k<=n);
+
+    document.getElementById("output").innerHTML = result;
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complete HTML Form</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        form{
+            width: 700px;
+            margin: auto;
+            padding: 20px;
+            border: 3px solid black;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        fieldset{
+            border: 2px solid blue;
+            padding: 15px;
+        }
+
+        legend{
+            font-size: 22px;
+            font-weight: bold;
+            color: darkblue;
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input, textarea, select{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        .radio,
+        .checkbox{
+            width: auto;
+        }
+
+        .btn{
+            width: 120px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .reset{
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+
+<fieldset>
+
+<legend>Registration Form</legend>
+
+<!-- First Name -->
+<label>First Name:</label>
+<input type="text"
+name="fname"
+placeholder="Enter First Name"
+required
+maxlength="20">
+
+<!-- Middle Name -->
+<label>Middle Name:</label>
+<input type="text"
+name="mname"
+placeholder="Enter Middle Name">
+
+<!-- Last Name -->
+<label>Last Name:</label>
+<input type="text"
+name="lname"
+placeholder="Enter Last Name"
+required>
+
+<!-- Password -->
+<label>Password:</label>
+<input type="password"
+name="password"
+placeholder="Enter Password"
+required
+minlength="6">
+
+<!-- Email -->
+<label>Email:</label>
+<input type="email"
+name="email"
+placeholder="example@gmail.com"
+required>
+
+<!-- Phone Number -->
+<label>Phone Number:</label>
+<input type="tel"
+name="phone"
+placeholder="98XXXXXXXX"
+pattern="[0-9]{10}"
+required>
+
+<!-- Age -->
+<label>Age:</label>
+<input type="number"
+name="age"
+min="1"
+max="100">
+
+<!-- Date of Birth -->
+<label>Date of Birth:</label>
+<input type="date"
+name="dob">
+
+<!-- Time -->
+<label>Select Time:</label>
+<input type="time"
+name="time">
+
+<!-- URL -->
+<label>Website URL:</label>
+<input type="url"
+name="website"
+placeholder="https://example.com">
+
+<!-- File Upload -->
+<label>Upload File:</label>
+<input type="file"
+name="file">
+
+<!-- Radio Button -->
+<label>Gender:</label><br>
+
+<input type="radio"
+name="gender"
+value="Male"
+class="radio"> Male
+
+<input type="radio"
+name="gender"
+value="Female"
+class="radio"> Female
+
+<input type="radio"
+name="gender"
+value="Other"
+class="radio"> Other
+
+<br><br>
+
+<!-- Checkbox -->
+<label>Hobbies:</label><br>
+
+<input type="checkbox"
+name="hobby"
+value="Music"
+class="checkbox"> Music
+
+<input type="checkbox"
+name="hobby"
+value="Sports"
+class="checkbox"> Sports
+
+<input type="checkbox"
+name="hobby"
+value="Reading"
+class="checkbox"> Reading
+
+<br><br>
+
+<!-- Text Area -->
+<label>Address:</label>
+<textarea rows="4"
+cols="40"
+placeholder="Enter your address"></textarea>
+
+<!-- Select and Option -->
+<label>Select Faculty:</label>
+
+<select name="faculty">
+
+<option value="">--Select Faculty--</option>
+
+<option value="Engineering">Engineering</option>
+
+<option value="Management">Management</option>
+
+<option value="Science">Science</option>
+
+<option value="Education">Education</option>
+
+</select>
+
+<!-- Datalist -->
+<label>Choose Browser:</label>
+
+<input list="browsers"
+name="browser"
+placeholder="Select Browser">
+
+<datalist id="browsers">
+    <option value="Google Chrome">
+    <option value="Mozilla Firefox">
+    <option value="Microsoft Edge">
+    <option value="Opera">
+</datalist>
+
+<!-- Button -->
+<label>Normal Button:</label>
+<input type="button"
+value="Click Me">
+
+<br><br>
+
+<!-- Submit and Reset -->
+<input type="submit"
+value="Submit"
+class="btn">
+
+<input type="reset"
+value="Reset"
+class="btn reset">
+
+</fieldset>
+
+</form>
+
+</body>
+</html>

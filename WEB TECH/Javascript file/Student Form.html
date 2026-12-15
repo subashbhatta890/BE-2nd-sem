@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Form Validation Using Regular Expression</title>
+
+<style>
+body{
+    font-family:Arial;
+}
+
+input{
+    margin:5px;
+    padding:5px;
+}
+
+span{
+    color:red;
+    font-size:14px;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<!-- Form -->
+<form onsubmit="return ValidateForm()">
+
+<!-- Name -->
+<label>Name :</label>
+<input type="text" id="name">
+<span id="nameError"></span>
+
+<br><br>
+
+<!-- Username -->
+<label>Username :</label>
+<input type="text" id="username">
+<span id="userError"></span>
+
+<br><br>
+
+<!-- Email -->
+<label>Email :</label>
+<input type="email" id="email">
+<span id="emailError"></span>
+
+<br><br>
+
+<!-- Phone -->
+<label>Phone :</label>
+<input type="text" id="num">
+<span id="numError"></span>
+
+<br><br>
+
+<!-- Password -->
+<label>Password :</label>
+<input type="password" id="pass">
+<span id="passError"></span>
+
+<br><br>
+
+<!-- ZIP Code -->
+<label>ZIP Code :</label>
+<input type="text" id="zip">
+<span id="zipError"></span>
+
+<br><br>
+
+<!-- Date -->
+<label>Date (DD/MM/YYYY):</label>
+<input type="text" id="date">
+<span id="dateError"></span>
+
+<br><br>
+
+<!-- URL -->
+<label>Website :</label>
+<input type="text" id="url">
+<span id="urlError"></span>
+
+<br><br>
+
+<!-- Gender -->
+<label>Gender :</label>
+
+<input type="radio" name="gender" value="Male">Male
+
+<input type="radio" name="gender" value="Female">Female
+
+<input type="radio" name="gender" value="Other">Other
+
+<span id="genError"></span>
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<script>
+
+function ValidateForm(){
+
+//=============================
+// Get Input Values
+//=============================
+
+let name=document.getElementById("name").value;
+
+let username=document.getElementById("username").value;
+
+let email=document.getElementById("email").value;
+
+let phone=document.getElementById("num").value;
+
+let password=document.getElementById("pass").value;
+
+let zip=document.getElementById("zip").value;
+
+let date=document.getElementById("date").value;
+
+let url=document.getElementById("url").value;
+
+
+// Get selected gender
+let gender=document.querySelector('input[name="gender"]:checked');
+
+
+//=============================
+// Clear Previous Error Messages
+//=============================
+
+document.getElementById("nameError").innerHTML="";
+document.getElementById("userError").innerHTML="";
+document.getElementById("emailError").innerHTML="";
+document.getElementById("numError").innerHTML="";
+document.getElementById("passError").innerHTML="";
+document.getElementById("zipError").innerHTML="";
+document.getElementById("dateError").innerHTML="";
+document.getElementById("urlError").innerHTML="";
+document.getElementById("genError").innerHTML="";
+
+
+//=============================
+// Regular Expressions
+//=============================
+
+// Name (letters and spaces only)
+let namePattern=/^[A-Za-z ]+$/;
+
+// Username (letters, numbers and underscore)
+let usernamePattern=/^[A-Za-z0-9_]+$/;
+
+// Email
+let emailPattern=/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,}$/;
+
+// Nepal Phone Number
+let phonePattern=/^(98|97)\d{8}$/;
+
+// Strong Password
+let passwordPattern=/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$%?&]).{8,}$/;
+
+// ZIP Code (5 digits)
+let zipPattern=/^[0-9]{5}$/;
+
+// Date (DD/MM/YYYY)
+let datePattern=/^\d{2}\/\d{2}\/\d{4}$/;
+
+// URL
+let urlPattern=/^https?:\/\/.+$/;
+
+
+//=============================
+// Validation
+//=============================
+
+// Name Validation
+if(!namePattern.test(name)){
+document.getElementById("nameError").innerHTML=" Invalid Name";
+return false;
+}
+
+// Username Validation
+if(!usernamePattern.test(username)){
+document.getElementById("userError").innerHTML=" Invalid Username";
+return false;
+}
+
+// Email Validation
+if(!emailPattern.test(email)){
+document.getElementById("emailError").innerHTML=" Invalid Email";
+return false;
+}
+
+// Phone Validation
+if(!phonePattern.test(phone)){
+document.getElementById("numError").innerHTML=" Invalid Phone";
+return false;
+}
+
+// Password Validation
+if(!passwordPattern.test(password)){
+document.getElementById("passError").innerHTML=" Invalid Password";
+return false;
+}
+
+// ZIP Validation
+if(!zipPattern.test(zip)){
+document.getElementById("zipError").innerHTML=" Invalid ZIP";
+return false;
+}
+
+// Date Validation
+if(!datePattern.test(date)){
+document.getElementById("dateError").innerHTML=" Invalid Date";
+return false;
+}
+
+// URL Validation
+if(!urlPattern.test(url)){
+document.getElementById("urlError").innerHTML=" Invalid URL";
+return false;
+}
+
+// Gender Validation
+if(!gender){
+document.getElementById("genError").innerHTML=" Select Gender";
+return false;
+}
+
+
+// If every validation is successful
+alert("Form Submitted Successfully");
+
+return true;
+
+}
+
+</script>
+
+</body>
+</html>

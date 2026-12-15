@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JavaScript Input & Output Methods</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+}
+.container{
+    width:420px;
+    margin:40px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+button{
+    padding:8px 15px;
+    margin:5px;
+}
+input{
+    width:100%;
+    padding:8px;
+    margin:8px 0;
+}
+</style>
+
+<!-- Internal JavaScript -->
+<script>
+function internalJS(){
+    alert("This is Internal JavaScript");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>JavaScript Demo</h2>
+
+<!-- Inline JavaScript -->
+<button onclick="alert('This is Inline JavaScript')">
+Inline JS
+</button>
+
+<!-- Internal JavaScript -->
+<button onclick="internalJS()">
+Internal JS
+</button>
+
+<!-- External JavaScript -->
+<button onclick="externalJS()">
+External JS
+</button>
+
+<hr>
+
+<h3>Student Form</h3>
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="showFormData()">
+Submit
+</button>
+
+<hr>
+
+<button onclick="promptExample()">
+Prompt Input
+</button>
+
+<button onclick="confirmExample()">
+Confirm Input
+</button>
+
+<hr>
+
+<h3>Output</h3>
+
+<p id="output"></p>
+
+</div>
+
+<script src="JavaScript.js"></script>
+
+</body>
+</html>

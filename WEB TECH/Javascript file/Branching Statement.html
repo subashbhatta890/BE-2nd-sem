@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Branching Statements in JavaScript</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+        }
+
+        .box{
+            width:400px;
+            margin:40px auto;
+            padding:20px;
+            background:white;
+            border:1px solid gray;
+            border-radius:8px;
+        }
+
+        button{
+            padding:8px 15px;
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>JavaScript Branching Statements</h2>
+
+<label>Enter Marks :</label>
+<input type="number" id="marks">
+
+<br><br>
+
+<label>Enter Day (1-7):</label>
+<input type="number" id="day">
+
+<br><br>
+
+<button onclick="checkResult()">Show Result</button>
+
+<hr>
+
+<p id="output"></p>
+
+</div>
+
+<script>
+
+function checkResult(){
+
+    let marks = Number(document.getElementById("marks").value);
+    let day = Number(document.getElementById("day").value);
+
+    let result = "";
+
+    // 1. if Statement
+    if(marks >= 40){
+        result += "<b>If:</b> Pass<br>";
+    }
+
+    // 2. if...else Statement
+    if(marks >= 40){
+        result += "<b>If-Else:</b> Pass<br>";
+    }
+    else{
+        result += "<b>If-Else:</b> Fail<br>";
+    }
+
+    // 3. if...else if...else Statement
+    if(marks >= 80){
+        result += "<b>Grade:</b> Distinction<br>";
+    }
+    else if(marks >= 60){
+        result += "<b>Grade:</b> First Division<br>";
+    }
+    else if(marks >= 40){
+        result += "<b>Grade:</b> Pass<br>";
+    }
+    else{
+        result += "<b>Grade:</b> Fail<br>";
+    }
+
+    // 4. switch Statement
+    switch(day){
+
+        case 1:
+            result += "<b>Day:</b> Sunday";
+            break;
+
+        case 2:
+            result += "<b>Day:</b> Monday";
+            break;
+
+        case 3:
+            result += "<b>Day:</b> Tuesday";
+            break;
+
+        case 4:
+            result += "<b>Day:</b> Wednesday";
+            break;
+
+        case 5:
+            result += "<b>Day:</b> Thursday";
+            break;
+
+        case 6:
+            result += "<b>Day:</b> Friday";
+            break;
+
+        case 7:
+            result += "<b>Day:</b> Saturday";
+            break;
+
+        default:
+            result += "<b>Day:</b> Invalid";
+    }
+
+    document.getElementById("output").innerHTML = result;
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Asynchronous JavaScript</title>
+</head>
+<body>
+
+<h2>Asynchronous JavaScript Demo</h2>
+
+<script>
+// Callback
+function greet(name, callback){
+    console.log("Hello " + name);
+    callback();
+}
+
+greet("Subash", function(){
+    console.log("Callback Executed");
+});
+
+// Promise
+let p = new Promise((resolve)=>{
+    resolve("Promise Success");
+});
+
+p.then(result => console.log(result));
+
+// Async/Await
+async function show(){
+    return "Async Await Success";
+}
+
+show().then(console.log);
+
+// XMLHttpRequest
+let xhr = new XMLHttpRequest();
+xhr.open("GET","students.json",true);
+
+xhr.onload=function(){
+    console.log(xhr.responseText);
+};
+
+xhr.send();
+
+</script>
+
+</body>
+</html>

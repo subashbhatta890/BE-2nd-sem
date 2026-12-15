@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Tables in HTML</title>
+	<style>
+		#firstid{
+			background-color:lightblue;
+			font-size: 24px;
+            text-align: center;
+		}
+
+		#second{
+			background-color:yellowgreen;
+			font-size: 18px;
+            text-align: center;
+		}
+
+		#third{
+			background-color:orangered;
+			font-size: 18px;
+            text-align: center;
+		}
+
+		#Forth{
+			background-color:green;
+			font-size: 18px;
+            text-align: center;
+		}
+
+		#fifth{
+			background-color:sandybrown;
+			font-size: 18px;
+            text-align: center;
+		}
+
+		#sixth{
+			background-color:hotpink;
+			font-size: 20px;
+            text-align: center;
+		}
+
+		#seventh{
+			background-color:saddlebrown;
+			font-size: 24px;
+            text-align: center;
+		}
+
+	</style>
+</head>
+<body>
+	<p> <b> <h1 align="center">Welcome to the database of the student details</h1></b></p>
+	<table border="3" width="500px"  height="500px" cellspacing="0" cellpadding="2" align="center">
+		<caption><b><h4>Student Details</b> </h4></caption>
+
+		<thead ID="firstid">
+			<tr bgcolor="lightblue">
+			<th>ID</th>
+			<th> NAME</th>
+			<th> Faculty</th>
+			<th> Semester</th>
+		</thead>
+
+		<tbody align="center">
+			<tr id="second">
+			<td> 101</td>
+			<td>Harilal</td>
+			<td> Science and Technology</td>
+			<td> 1st semester</td>
+		</tr>
+
+		<tr id="third">
+			<td> 102</td>
+			<td> Shyam</td>
+			<td> Civil Engineering </td>
+			<td> 2nd Semester </td>
+			</tr>
+
+			<tr id="Fourth">
+			<td> 103</td>
+			<td> Ayadi</td>
+			<td> Software Engineering </td>
+			<td> 3rd Semester</td>
+			</tr> 
+
+			<tr id="fifth"> 
+				<td> 104</td>
+				<td> MR. Samrat</td>
+				<td> Computer Engineering</td>
+				<td> Fourth Semester</td>
+			</tr>
+
+			<tr id="sixth">
+				<td colspan="4" align="center"> Total Student = 36 <br> Present Student= 5 <br> Absent Student= 25</td>
+			</tr>
+
+		</tbody>
+
+		<tfoot>
+				<tr id="seventh"> 
+					<td colspan="4" align="center"> There are the List of Some Students </td>
+				</tr>
+			</tfoot>
+</body>
+</html>

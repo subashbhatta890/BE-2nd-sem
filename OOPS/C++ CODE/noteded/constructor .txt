@@ -1,0 +1,59 @@
+CONSTRUCTOR AND TYPES OF CONSTRUCTOR 
+Constructor is a special types of function which is created automatically when object is called.
+It has same name as class name
+we have different types of constructor. they are
+ 
+1. default constructor 
+It is a type of constructor which doesn't takes/passes any argument.
+sytax:
+class Class_name()
+{
+	//code to be executed
+}
+
+2. Parameterized Constructor 
+it is type of constructor which passes argument
+sytax:
+class class_name(args1, args2)
+{
+	//code to executed
+}
+3. copy Constructor
+It is type constructor which is used to declare and initialize an object with another object
+syntax:
+class class_name(class_name &ref)
+{
+	//code to be executed 
+}
+
+combine all the code 
+class Demo {
+public:
+    int a;
+
+    // Default Constructor
+    Demo() {
+        a = 0;
+        cout << "Default constructor is called: " << a << endl;
+    }
+
+    // Parameterized Constructor
+    Demo(int x) {
+        a = x;
+        cout << "Parameterized constructor is called: " << a << endl;
+    }
+
+    // Copy Constructor
+    Demo(Demo &d) {
+        a = d.a;
+        cout << "Copy constructor is called: " << a << endl;
+    }
+};
+
+int main() {
+    Demo d1;       // Calls default constructor
+    Demo d2(5);    // Calls parameterized constructor
+    Demo d3(d2);   // Calls copy constructor
+
+    return 0;
+}

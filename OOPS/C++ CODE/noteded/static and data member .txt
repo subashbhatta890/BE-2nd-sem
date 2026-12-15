@@ -1,0 +1,29 @@
+STATIC DATA MEMBER AND STATIC MEMBER FUNCTIONS 
+---Static data member---
+1. static data member is shared by all the obejcts of the class 
+2. Only one copy of the static data member exists.
+3. it must be defined outside the class by initize 0 
+
+---Static member function---
+1. it belongs to the class rather than any specific obejct 
+2. it can be declared using the static keyword 
+3. it can access only static data member 
+ 
+class Employee{
+private:
+static int totalEmp;
+public:
+Employee(){
+totalEmp++;
+}
+static void showTotal(){
+cout<<"Total Employee:"<<totalEmp<<endl;
+}
+};
+int Employee::totalEmp=0;
+int main()
+{
+Employee e1, e2, e3;
+Employee::showTotal();
+return 0;
+}

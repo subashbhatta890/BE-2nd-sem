@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multimedia Tools and Image Map in HTML</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #dbeafe, #f0f9ff);
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1,h2{
+        color: #1e3a8a;
+    }
+
+    .container{
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .card{
+        background: white;
+        padding: 20px;
+        margin: 25px 0;
+        border-radius: 15px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+    }
+
+    .card:hover{
+        transform: scale(1.02);
+    }
+
+    img{
+        border-radius: 10px;
+        border: 3px solid #2563eb;
+    }
+
+    audio, video{
+        width: 80%;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+
+    p{
+        color: #444;
+        font-size: 18px;
+    }
+
+    footer{
+        margin-top: 30px;
+        padding: 15px;
+        background: #1e3a8a;
+        color: white;
+        border-radius: 10px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Multimedia Tools and Image Map in HTML</h1>
+
+    <!-- Image Section -->
+    <div class="card">
+        <h2>Image File</h2>
+        <img src="cr-7.jpg" alt="ronaldo" width="500" height="500">
+    </div>
+
+    <!-- Audio Section -->
+    <div class="card">
+        <h2>Audio Player</h2>
+
+        <audio controls>
+            <source src="Main barish.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </div>
+
+    <!-- Video Section -->
+    <div class="card">
+        <h2>Video Player</h2>
+        <p>This section displays a video file.</p>
+
+        <video width="600" controls autoplay loop muted>
+            <source src="Dance.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </div>
+
+    <!-- Image Map Section -->
+    <div class="card">
+        <h2>Image Map</h2>
+
+        <p>
+            Click different regions of the world map to learn more about
+            various countries and regions.
+        </p>
+
+        <img src="WorldMap.jpg"
+             alt="Interactive World Map"
+             usemap="#WorldMap"
+             width="800"
+             height="600">
+
+        <map name="WorldMap">
+
+            <!-- Rectangle -->
+            <area shape="rect"
+                  coords="165,253,182,193"
+                  href="https://en.wikipedia.org/wiki/United_States"
+                  alt="United States"
+                  title="United States">
+
+            <!-- Circle -->
+            <area shape="circle"
+                  coords="337,46,74"
+                  href="https://denmark.dk/people-and-culture/greenland"
+                  alt="Greenland"
+                  title="Greenland">
+
+            <!-- Polygon -->
+            <area shape="poly"
+                  coords="548,222,577,193,575,249,598,249,609,268,635,264,654,228,668,215,681,194,652,179,627,211,601,210"
+                  href="https://en.wikipedia.org/wiki/China"
+                  alt="China"
+                  title="China">
+
+        </map>
+    </div>
+
+</div>
+
+<footer>
+    Laboratory Experiment: Multimedia and Image Map in HTML
+</footer>
+
+</body>
+</html>

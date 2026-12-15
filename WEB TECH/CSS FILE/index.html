@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Types Demonstration</title>
+
+<style>
+body{
+    background-color:#f8d7da;
+    font-family:Arial, sans-serif;
+    margin:20px;
+}
+
+/* Main Heading */
+h1{
+    text-align:center;
+    color:darkred;
+    background-color:#ffd6e0;
+    padding:20px;
+    border:3px solid red;
+    border-radius:10px;
+}
+
+/* Container */
+.parent1{
+    text-align:center;
+}
+
+/* Common Box Style */
+.box{
+    margin:20px 0;
+    padding:20px;
+    border-radius:12px;
+    border:3px solid black;
+    box-shadow:3px 3px 10px gray;
+}
+
+/* CSS Box */
+#child1{
+    background-color:#b3e5fc;
+    color:navy;
+}
+
+/* Embedded CSS Box */
+#child2{
+    background-color:#ccff90;
+    color:darkred;
+}
+
+/* Internal CSS Box */
+#child3{
+    background-color:#fff3cd;
+    color:brown;
+}
+
+/* External CSS Box */
+#child4{
+    background-color:#d7ccc8;
+    color:maroon;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Inline CSS Example -->
+<h1 style="text-align:center; color:darkred; background-color:#ffe6e6;
+padding:20px; border-radius:15px;">
+
+<div class="parent1">
+
+    <div id="child1" class="box">
+        <h2>CSS</h2>
+        <p>
+            CSS is used to style and layout web pages, controlling the appearance
+            of HTML elements. It allows developers to create visually appealing
+            designs and ensure a consistent look across a website.
+        </p>
+    </div>
+
+    <div id="child2" class="box">
+        <h2>Embedded CSS</h2>
+        <p>
+            Embedded CSS is written inside the &lt;style&gt; tag in the head section
+            of an HTML document. It applies styles to elements on a single web page.
+        </p>
+    </div>
+
+    <div id="child3" class="box">
+        <h2>Internal CSS</h2>
+        <p>
+            Internal CSS is defined within the HTML document's style element.
+            It allows styling of multiple elements on the same page.
+        </p>
+    </div>
+
+    <div id="child4" class="box">
+        <h2>External CSS</h2>
+        <p>
+            External CSS is stored in a separate .css file and linked to the HTML
+            document. It allows the same styles to be used across multiple web pages.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

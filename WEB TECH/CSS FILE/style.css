@@ -1,0 +1,63 @@
+body{
+    background-color:#f8d7da;
+    font-family:Arial, sans-serif;
+    margin:20px;
+}
+
+/* Main Heading */
+h1{
+    text-align:center;
+    color:darkred;
+    background-color:#ffd6e0;
+    padding:20px;
+    border:3px solid red;
+    border-radius:10px;
+}
+
+/* Container */
+.parent1{
+    text-align:center;
+}
+
+/* Common Box Style */
+.box{
+    margin:20px 0;
+    padding:20px;
+    border-radius:12px;
+    border:3px solid black;
+    box-shadow:3px 3px 10px gray;
+}
+
+/* CSS Section */
+#child1{
+    background-color:#b3e5fc;
+    color:navy;
+}
+
+/* Embedded CSS Section */
+#child2{
+    background-color:#ccff90;
+    color:darkred;
+}
+
+/* Internal CSS Section */
+#child3{
+    background-color:#fff3cd;
+    color:brown;
+}
+
+/* External CSS Section */
+#child4{
+    background-color:#d7ccc8;
+    color:maroon;
+}
+
+h2{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.6;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Example</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            margin: 5px;
+        }
+
+        /* Element Selector */
+        p {
+            color: blue;
+        }
+
+        /* ID Selector */
+        #header {
+            background-color: lightgray;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .menu {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Descendant Selector */
+        div p {
+            background-color: lightyellow;
+        }
+
+        /* Child Selector */
+        ul > li {
+            color: purple;
+        }
+
+        /* Adjacent Sibling Selector */
+        h2 + p {
+            font-size: 20px;
+            color: green;
+        }
+
+        /* General Sibling Selector */
+        h2 ~ p {
+            border-left: 3px solid gray;
+            padding-left: 10px;
+        }
+
+        /* Pseudo-class Selector */
+        a:hover {
+            color: orange;
+        }
+
+        li:first-child {
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: brown;
+        }
+
+        /* Pseudo-element Selector */
+        p::first-letter {
+            font-size: 25px;
+            color: red;
+        }
+
+        p::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            background-color: lightcyan;
+        }
+
+        input[type="password"] {
+            background-color: lightpink;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="header">CSS Selectors Demonstration</h1>
+
+    <p>This paragraph is styled using the element selector.</p>
+
+    <p class="menu">This paragraph uses the class selector.</p>
+
+    <div>
+        <p>This paragraph is inside a div (Descendant Selector).</p>
+    </div>
+
+    <h2>Combinator Selectors Example</h2>
+
+    <p>This paragraph is selected by the adjacent sibling selector.</p>
+
+    <p>This paragraph is selected by the general sibling selector.</p>
+
+    <p>Another general sibling paragraph.</p>
+
+    <h3>Child Selector Example</h3>
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+    </ul>
+
+    <h3>Pseudo-class Example</h3>
+    <a href="#">Move mouse over this link</a>
+
+    <h3>Attribute Selector Example</h3>
+
+    <form>
+        Username: <input type="text"><br><br>
+        Password: <input type="password">
+    </form>
+
+</body>
+</html>
