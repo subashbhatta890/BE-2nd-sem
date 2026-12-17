@@ -1,0 +1,28 @@
+// WAP TO INITIALIZE NAME, ROLL, AND MARKS OF STUDENT USING DEFAULT, PARAMETERIZED AND COPY CONSTRUCTOR AND DISPLAY THE OBTAINED INFORMARTION 
+#include<iostream>
+using namespace std;
+class Student{
+	private:
+		int roll;
+		string name;
+		float marks;
+		public:
+			Student(int r, string n, float m)
+			{
+				roll=r;
+				name=n;
+				marks=m;
+			}
+			void display()
+			{
+				cout<<"\nRoll Number:"<<roll<<endl;
+				cout<<"Name:"<<name<<endl;
+				cout<<"Marks:"<<marks<<endl;
+			}
+};
+int main()
+{
+	Student s1(10, "Hari", 80);
+	s1.display();
+	return 0;
+}
